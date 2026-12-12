@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-12T05:51:04.795020",
-  "total_articles": 15078,
+  "generated_at": "2026-12-12T22:01:29.087014",
+  "total_articles": 10480,
   "by_category": {
-    "Gadgets": 308,
-    "General": 12924,
-    "AI & Tech": 1010,
-    "Hardware & Chips": 82,
-    "EV & Auto": 100,
-    "Business & Policy": 654
+    "General": 8865,
+    "Hardware & Chips": 64,
+    "AI & Tech": 789,
+    "Business & Policy": 447,
+    "EV & Auto": 81,
+    "Gadgets": 234
   },
   "top_sources": {
-    "Google News": 14171,
-    "Wikipedia": 907
+    "Google News": 9838,
+    "Wikipedia": 642
   }
 }
